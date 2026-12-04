@@ -2,6 +2,12 @@
   "batch_count": 180,
   "batches": [
     {
+      "captured_at": "2026-12-04T17:20:22+00:00",
+      "item_count": 21,
+      "path": "batches/2026-12-05/0220.json",
+      "sha256": "8b605cbbbda11d848e767e41474868236ad8e08aa43d381e630284404a7eb5d8"
+    },
+    {
       "captured_at": "2026-12-04T13:20:09+00:00",
       "item_count": 21,
       "path": "batches/2026-12-04/2220.json",
@@ -1074,15 +1080,9 @@
       "item_count": 21,
       "path": "batches/2026-11-05/0620.json",
       "sha256": "eb0e0c48f1d35701b9ec00333794e6e3b73bcfafe032788519c1bc364904109c"
-    },
-    {
-      "captured_at": "2026-11-04T17:20:00+00:00",
-      "item_count": 21,
-      "path": "batches/2026-11-05/0220.json",
-      "sha256": "c2032e178789c0551c81f7a0c2993f1ac632c4f2159baac6c63b663c1321b113"
     }
   ],
-  "latest_collection_success_at": "2026-12-04T13:20:09+00:00",
+  "latest_collection_success_at": "2026-12-04T17:20:22+00:00",
   "schema_version": 2,
-  "updated_at": "2026-12-04T13:20:18+00:00"
+  "updated_at": "2026-12-04T17:20:29+00:00"
 }
